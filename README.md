@@ -47,7 +47,7 @@
 
 ## 2. 설치와 실행
 
-필요한 것: Python 3.10 이상, PyTorch 2.x. GPU는 필요 없습니다. 실행 기록은 CPU에서 PyTorch 2.15.0, Python 3.14로 만들었습니다.
+필요한 것: Python 3.10 이상, PyTorch 2.x. GPU는 필요 없습니다. 실행 기록은 CPU에서 PyTorch 2.15.0, Python 3.14로 만들었습니다. `requirements.txt`는 실행 기록과 같은 결과를 다시 보기 쉽도록 이 버전(2.15.0)으로 고정했습니다. 다른 PyTorch 2.x를 쓰려면 직접 설치하면 됩니다.
 
 ```bash
 python -m venv .venv

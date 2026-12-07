@@ -9,7 +9,7 @@ encoder는 지난 K회차 번호를 읽고, decoder는 다음 회차 번호 6개
 - 지난 회차에 다음 회차를 알려 주는 정보가 있다면 앞 model의 검증 loss가 더 낮아야 한다.
 - 맞힌 개수: 무작위로 6개를 골라도 평균 6 × 6 / 45 = 0.8개를 맞힌다.
 """
-import argparse, csv, math, random
+import argparse, csv, random
 import torch
 import torch.nn as nn
 from transformer import Transformer, make_optimizer
