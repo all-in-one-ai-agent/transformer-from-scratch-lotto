@@ -1,1 +1,1 @@
-torch>=2.0
+torch==2.15.0  # README 실행 기록(logs/)을 만든 버전
